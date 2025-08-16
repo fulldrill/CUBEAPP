@@ -1,0 +1,14 @@
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\bin\Debug\net9.0\OurAdvancedAdd.exe
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\bin\Debug\net9.0\OurAdvancedAdd.deps.json
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\bin\Debug\net9.0\OurAdvancedAdd.runtimeconfig.json
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\bin\Debug\net9.0\OurAdvancedAdd.dll
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\bin\Debug\net9.0\OurAdvancedAdd.pdb
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\obj\Debug\net9.0\OurAdvancedAdd.GeneratedMSBuildEditorConfig.editorconfig
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\obj\Debug\net9.0\OurAdvancedAdd.AssemblyInfoInputs.cache
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\obj\Debug\net9.0\OurAdvancedAdd.AssemblyInfo.cs
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\obj\Debug\net9.0\OurAdvancedAdd.csproj.CoreCompileInputs.cache
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\obj\Debug\net9.0\OurAdvancedAdd.dll
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\obj\Debug\net9.0\refint\OurAdvancedAdd.dll
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\obj\Debug\net9.0\OurAdvancedAdd.pdb
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\obj\Debug\net9.0\OurAdvancedAdd.genruntimeconfig.cache
+E:\JENKINS2\DAY3\OurAdvancedAdd\OurAdvancedAdd\obj\Debug\net9.0\ref\OurAdvancedAdd.dll
